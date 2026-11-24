@@ -2,7 +2,7 @@
 # Hi, I'm Analp Kalore 👋<br><br>**DevOps Engineer | Cloud & Infrastructure | Backend Development | AI Enthusiast**<br><br>I'm an IT graduate and engineer passionate about building reliable, scalable, and automated software systems.<br><br>Currently working in the **DevOps and Cloud Engineering** space, with hands-on experience in infrastructure automation, CI/CD pipelines, containerization, cloud deployments, and Python-based automation.<br><br>### 🛠️ Technologies & Tools<br><br>- **DevOps & CI/CD:** GitHub Actions, Docker, Terraform<br>- **Cloud:** Google Cloud Platform (GCP), Cloud Run<br>- **Programming:** Python, Java, JavaScript<br>- **Backend:** Flask app, REST APIs, Backend Development<br>- **Exploring:** Kubernetes, AI/ML, Generative AI, System Design<br><br>### 🚀 What I'm Working Towards<br><br>- Building deeper expertise in AI, MLops, devops, and Cloud Engineering.<br>- Improving my software engineering and backend development skills.<br>- Exploring AI, Machine Learning, and Generative AI.<br>- Building practical projects and contributing to open-source.<br>- Continuously learning how to design and build production-ready systems.<br><br>### 💡 My Philosophy<br><br>I believe in continuous learning, solving real-world problems, and becoming a better engineer with every project.<br><br>**Always building. Always learning. Always improving.** 🚀
 
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Analp Kalore) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaloreanalp@gmail.com) 
 
 # 💻 Tech Stack:
